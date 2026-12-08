@@ -1,0 +1,9 @@
+const blk = (key, text, style = 'normal') => ({ _type: 'block', _key: key, style, markDefs: [], children: [{ _type: 'span', _key: key + 's', text, marks: [] }] });
+export const posts = [
+  { _id: 'post-1', _type: 'post', _createdAt: '2026-03-18T10:00:00Z', title: 'Getting started with Astro and Sanity', slug: { _type: 'slug', current: 'getting-started-with-astro-and-sanity' }, excerpt: 'Learn how to pair Astro’s fast, content-focused rendering with Sanity’s flexible structured content.', mainImage: null,
+    body: [blk('a1', 'Why Astro and Sanity?', 'h2'), blk('a2', 'Astro ships zero JavaScript by default, while Sanity gives editors a real-time studio with structured content. Together they make a fast, maintainable blog.'), blk('a3', 'Fetching content', 'h2'), blk('a4', 'Use GROQ to query your posts and render them with Portable Text. Everything is typed and composable.')] },
+  { _id: 'post-2', _type: 'post', _createdAt: '2026-02-27T09:30:00Z', title: 'Modeling content with schemas', slug: { _type: 'slug', current: 'modeling-content-with-schemas' }, excerpt: 'Good schemas make editing pleasant and querying predictable. Here are a few patterns we like.', mainImage: null,
+    body: [blk('b1', 'Start with the editor', 'h2'), blk('b2', 'Think about what editors need to express, then model fields that map directly onto those needs.'), blk('b3', 'Keep it small and composable.', 'blockquote')] },
+  { _id: 'post-3', _type: 'post', _createdAt: '2026-01-12T16:45:00Z', title: 'Visual editing with the Presentation tool', slug: { _type: 'slug', current: 'visual-editing-with-the-presentation-tool' }, excerpt: 'Click-to-edit overlays let content teams update the live site without leaving the preview.', mainImage: null,
+    body: [blk('c1', 'Click to edit', 'h2'), blk('c2', 'Enable visual editing in your environment and the Presentation tool will overlay editable regions on your pages.')] },
+];
